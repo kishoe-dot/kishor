@@ -1,0 +1,10 @@
+*# Ignore build output
+/target/
+
+# H2 database file
+/data/
+
+# IDE files
+*.iml
+.idea/
+.vscode/
